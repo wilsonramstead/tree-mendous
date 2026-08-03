@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- DEMO: remove noindex when site goes live -->
+<meta name="robots" content="noindex, nofollow">
+
+<title>Tree-Mendous Tree Service, Inc | Tree Removal &amp; Plant Nursery in Spring Hill, FL</title>
+<meta name="description" content="Tree-Mendous is Spring Hill's tree service and plant nursery in one: expert trimming, removal and lot clearing, plus healthy trees and plants to replant what we clear. Rated 5.0 stars.">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tree-Mendous Tree Service, Inc">
+<meta property="og:title" content="Tree-Mendous Tree Service &amp; Nursery | Spring Hill, FL">
+<meta property="og:description" content="The Spring Hill crew that clears your lot and helps you regrow it. Tree trimming, removal, lot clearing and a full plant &amp; tree nursery. Rated 5.0 stars across 85 reviews.">
+<meta property="og:url" content="https://wilsonramstead.github.io/tree-mendous/">
+<meta property="og:image" content="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=1200&h=630&q=80">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Tree-Mendous Tree Service &amp; Nursery | Spring Hill, FL">
+<meta name="twitter:description" content="Spring Hill's tree service and plant nursery in one. We remove trees and help you grow new ones. Rated 5.0 stars.">
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=1200&h=630&q=80">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Calistoga&family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --leaf-900:#1f3a26;
+  --leaf-800:#274c30;
+  --leaf-700:#2f5d3a;
+  --leaf-600:#3d7a49;
+  --leaf-500:#4f9a5b;
+  --leaf-200:#c3ddc4;
+  --orange:#e0721e;
+  --orange-600:#c95f12;
+  --orange-200:#f6cfa4;
+  --cream:#faf5e9;
+  --cream-2:#f3ebd8;
+  --cream-3:#eadfc4;
+  --ink:#22301f;
+  --ink-soft:#4a5a44;
+  --white:#ffffff;
+  --shadow:0 14px 40px rgba(31,58,38,.14);
+  --shadow-sm:0 6px 18px rgba(31,58,38,.10);
+  --radius:18px;
+  --maxw:1160px;
+}
+
+*{box-sizing:border-box}
+html,body{overflow-x:clip}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Figtree",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+  color:var(--ink);
+  background:var(--cream);
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3,.display{font-family:"Calistoga",Georgia,serif;font-weight:400;line-height:1.12;letter-spacing:.2px}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{width:100%;max-width:var(--maxw);margin-inline:auto;padding-inline:clamp(18px,5vw,40px)}
+
+/* ---------- Buttons ---------- */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.5em;
+  font-family:"Figtree",sans-serif;font-weight:700;font-size:1rem;
+  text-decoration:none;border-radius:999px;cursor:pointer;border:0;
+  padding-block:.85em;padding-inline:1.5em;line-height:1;
+  transition:transform .15s ease, box-shadow .15s ease, background .15s ease;
+}
+.btn-primary{background:var(--orange);color:#fff;box-shadow:0 8px 20px rgba(224,114,30,.32)}
+.btn-primary:hover{background:var(--orange-600);transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1.5px solid rgba(255,255,255,.6)}
+.btn-ghost:hover{background:rgba(255,255,255,.24);transform:translateY(-2px)}
+.btn-leaf{background:var(--leaf-700);color:#fff;box-shadow:0 8px 20px rgba(47,93,58,.28)}
+.btn-leaf:hover{background:var(--leaf-800);transform:translateY(-2px)}
+.btn svg{width:1.05em;height:1.05em;flex:0 0 auto}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(250,245,233,.92);
+  backdrop-filter:saturate(1.3) blur(10px);
+  border-bottom:1px solid var(--cream-3);
+}
+.header-inner{
+  display:flex;align-items:center;gap:16px;
+  padding-block:12px;min-width:0;
+}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;min-width:0;flex:1 1 auto}
+.brand-mark{
+  flex:0 0 auto;width:42px;height:42px;border-radius:12px;
+  background:radial-gradient(circle at 32% 28%,var(--leaf-500),var(--leaf-700));
+  display:grid;place-items:center;box-shadow:var(--shadow-sm);
+}
+.brand-mark svg{width:26px;height:26px}
+.brand-text{min-width:0}
+.brand-name{
+  font-family:"Calistoga",serif;font-size:1.12rem;color:var(--leaf-800);
+  line-height:1.05;white-space:normal;
+}
+.brand-name .orange{color:var(--orange-600)}
+.brand-sub{font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft);font-weight:600}
+.nav{display:flex;align-items:center;gap:26px;margin-left:auto}
+.nav a{text-decoration:none;font-weight:600;color:var(--leaf-800);font-size:.98rem}
+.nav a:hover{color:var(--orange-600)}
+.header-cta{display:flex;align-items:center;gap:12px;flex:0 0 auto}
+.header-call{white-space:nowrap}
+@media (max-width:900px){ .nav{display:none} }
+@media (max-width:560px){
+  .header-inner{gap:10px}
+  .brand-name{font-size:1rem}
+  .header-call{padding-inline:1em;font-size:.92rem}
+  .brand-mark{width:38px;height:38px}
+}
+@media (max-width:360px){
+  .brand-sub{display:none}
+}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;color:#fff;isolation:isolate}
+.hero-bg{position:absolute;inset:0;z-index:-2;overflow:hidden}
+.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:center 40%}
+.hero::after{
+  content:"";position:absolute;inset:0;z-index:-1;
+  background:linear-gradient(180deg,rgba(24,46,29,.62) 0%,rgba(24,46,29,.5) 40%,rgba(20,38,25,.82) 100%);
+}
+.hero-inner{
+  padding-block:clamp(70px,13vw,140px);
+  max-width:720px;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:9px;
+  background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.32);
+  padding-block:.45em;padding-inline:1em;border-radius:999px;
+  font-weight:600;font-size:.82rem;letter-spacing:.04em;margin-bottom:22px;
+}
+.eyebrow .dot{width:8px;height:8px;border-radius:50%;background:var(--orange);box-shadow:0 0 0 4px rgba(224,114,30,.3)}
+.hero h1{font-size:clamp(2.3rem,6.4vw,4rem);margin:0 0 18px;text-shadow:0 2px 24px rgba(0,0,0,.28)}
+.hero h1 .leaf{color:#ffd9a0}
+.hero p.lede{font-size:clamp(1.05rem,2.4vw,1.28rem);max-width:34em;margin:0 0 30px;color:#f3f0e6}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px}
+.hero-stats{
+  display:flex;flex-wrap:wrap;gap:26px 40px;margin-top:40px;
+  padding-top:26px;border-top:1px solid rgba(255,255,255,.22);
+}
+.hstat{min-width:0}
+.hstat b{font-family:"Calistoga",serif;font-size:1.7rem;display:block;line-height:1}
+.hstat span{font-size:.82rem;color:#e6e2d5;letter-spacing:.03em}
+.stars{color:#ffce7a;letter-spacing:2px}
+
+/* ---------- Dual intro ---------- */
+.section{padding-block:clamp(56px,9vw,104px)}
+.sec-head{max-width:620px;margin-bottom:44px}
+.sec-head.center{margin-inline:auto;text-align:center}
+.kicker{
+  display:inline-block;font-weight:700;letter-spacing:.16em;text-transform:uppercase;
+  font-size:.76rem;color:var(--orange-600);margin-bottom:14px;
+}
+.sec-head h2{font-size:clamp(1.9rem,4.4vw,2.9rem);color:var(--leaf-800);margin:0 0 14px}
+.sec-head p{font-size:1.08rem;color:var(--ink-soft);margin:0}
+
+.dual{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.dual .card{
+  position:relative;border-radius:var(--radius);overflow:hidden;
+  min-height:340px;display:flex;flex-direction:column;justify-content:flex-end;
+  color:#fff;box-shadow:var(--shadow);isolation:isolate;min-width:0;
+}
+.dual .card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.dual .card::after{content:"";position:absolute;inset:0;z-index:-1;
+  background:linear-gradient(180deg,rgba(20,38,25,.15) 0%,rgba(20,38,25,.85) 92%)}
+.dual .card .card-body{padding:28px}
+.dual .card .tag{
+  display:inline-block;font-size:.74rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
+  background:var(--orange);padding-block:.35em;padding-inline:.8em;border-radius:999px;margin-bottom:12px;
+}
+.dual .card .tag.green{background:var(--leaf-500)}
+.dual .card h3{font-size:1.55rem;margin:0 0 8px}
+.dual .card p{margin:0;color:#eee9dc;font-size:.98rem}
+@media (max-width:720px){ .dual{grid-template-columns:1fr} }
+
+/* ---------- Services ---------- */
+.services-band{background:var(--cream-2)}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.svc{
+  background:var(--white);border-radius:var(--radius);padding:30px 26px;
+  box-shadow:var(--shadow-sm);border:1px solid var(--cream-3);min-width:0;
+  transition:transform .18s ease, box-shadow .18s ease;
+}
+.svc:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.svc .ic{
+  width:52px;height:52px;border-radius:14px;display:grid;place-items:center;margin-bottom:16px;
+  background:var(--leaf-200);color:var(--leaf-800);
+}
+.svc .ic svg{width:28px;height:28px}
+.svc h3{font-size:1.22rem;color:var(--leaf-800);margin:0 0 8px}
+.svc p{margin:0;color:var(--ink-soft);font-size:.96rem}
+@media (max-width:860px){ .svc-grid{grid-template-columns:1fr 1fr} }
+@media (max-width:540px){ .svc-grid{grid-template-columns:1fr} }
+
+/* ---------- Split feature ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,64px);align-items:center}
+.split.rev .split-media{order:2}
+.split-media{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);position:relative;min-width:0}
+.split-media img{width:100%;height:100%;min-height:320px;object-fit:cover}
+.split-body{min-width:0}
+.split-body h2{font-size:clamp(1.7rem,4vw,2.5rem);color:var(--leaf-800);margin:0 0 16px}
+.split-body p{color:var(--ink-soft);font-size:1.05rem;margin:0 0 16px}
+.check-list{list-style:none;padding:0;margin:8px 0 26px;display:grid;gap:12px}
+.check-list li{display:flex;gap:12px;align-items:flex-start;font-weight:500;color:var(--ink)}
+.check-list .tick{
+  flex:0 0 auto;width:24px;height:24px;border-radius:50%;background:var(--leaf-500);color:#fff;
+  display:grid;place-items:center;margin-top:2px;
+}
+.check-list .tick svg{width:14px;height:14px}
+@media (max-width:820px){
+  .split{grid-template-columns:1fr}
+  .split.rev .split-media{order:0}
+  .split-media img{min-height:260px}
+}
+
+/* nursery gallery strip */
+.nursery-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:26px}
+.nursery-strip img{border-radius:14px;height:150px;width:100%;object-fit:cover;box-shadow:var(--shadow-sm)}
+@media (max-width:540px){ .nursery-strip img{height:120px} }
+
+/* ---------- Palm callout ---------- */
+.palm-callout{
+  position:relative;color:#fff;border-radius:var(--radius);overflow:hidden;isolation:isolate;
+  padding-block:clamp(42px,7vw,72px);padding-inline:clamp(26px,5vw,60px);box-shadow:var(--shadow);
+}
+.palm-callout img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.palm-callout::after{content:"";position:absolute;inset:0;z-index:-1;
+  background:linear-gradient(100deg,rgba(20,42,26,.9) 0%,rgba(20,42,26,.55) 55%,rgba(20,42,26,.2) 100%)}
+.palm-callout .inner{max-width:560px}
+.palm-callout h2{font-size:clamp(1.6rem,3.8vw,2.4rem);margin:0 0 14px}
+.palm-callout p{color:#eee9dc;font-size:1.05rem;margin:0 0 24px}
+
+/* ---------- Testimonials ---------- */
+.reviews-band{background:var(--leaf-800);color:#fff}
+.reviews-band .kicker{color:var(--orange-200)}
+.reviews-band .sec-head h2{color:#fff}
+.review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.review{
+  background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);
+  border-radius:var(--radius);padding:28px 26px;min-width:0;display:flex;flex-direction:column;
+}
+.review .stars{font-size:1.05rem;margin-bottom:14px}
+.review blockquote{margin:0 0 18px;font-size:1rem;line-height:1.62;color:#f1efe6}
+.review .who{display:flex;align-items:center;gap:12px;margin-top:auto}
+.review .avatar{
+  width:40px;height:40px;border-radius:50%;flex:0 0 auto;display:grid;place-items:center;
+  font-family:"Calistoga",serif;font-size:1.05rem;color:#fff;background:var(--orange);
+}
+.review .who b{display:block;font-size:.98rem}
+.review .who span{font-size:.8rem;color:#c9d6c5}
+@media (max-width:860px){ .review-grid{grid-template-columns:1fr} }
+
+/* ---------- Info / hours ---------- */
+.info-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(26px,5vw,54px);align-items:start}
+.info-card{background:var(--white);border:1px solid var(--cream-3);border-radius:var(--radius);
+  padding:30px 28px;box-shadow:var(--shadow-sm)}
+.info-card h3{color:var(--leaf-800);font-size:1.3rem;margin:0 0 18px}
+.hours{width:100%;border-collapse:collapse}
+.hours th,.hours td{text-align:left;padding-block:11px;border-bottom:1px solid var(--cream-2);font-size:1rem}
+.hours th{font-weight:600;color:var(--ink)}
+.hours td{color:var(--ink-soft);text-align:right;font-variant-numeric:tabular-nums}
+.hours tr:last-child th,.hours tr:last-child td{border-bottom:0}
+.hours .closed{color:var(--orange-600);font-weight:600}
+.today-pill{display:inline-flex;align-items:center;gap:8px;background:var(--leaf-200);color:var(--leaf-800);
+  font-weight:700;font-size:.82rem;padding-block:.4em;padding-inline:.9em;border-radius:999px;margin-bottom:18px}
+.today-pill .dot{width:8px;height:8px;border-radius:50%;background:var(--leaf-600)}
+.contact-lines{list-style:none;padding:0;margin:0 0 22px;display:grid;gap:16px}
+.contact-lines li{display:flex;gap:14px;align-items:flex-start}
+.contact-lines .ic{flex:0 0 auto;width:40px;height:40px;border-radius:11px;background:var(--cream-2);
+  color:var(--orange-600);display:grid;place-items:center}
+.contact-lines .ic svg{width:20px;height:20px}
+.contact-lines b{display:block;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft)}
+.contact-lines a,.contact-lines span{color:var(--ink);text-decoration:none;font-weight:600;font-size:1.02rem}
+.contact-lines a:hover{color:var(--orange-600)}
+@media (max-width:820px){ .info-grid{grid-template-columns:1fr} }
+
+/* ---------- Final CTA ---------- */
+.final-cta{background:var(--orange);color:#fff;text-align:center}
+.final-cta h2{font-size:clamp(1.9rem,4.6vw,3rem);margin:0 0 14px}
+.final-cta p{font-size:1.12rem;max-width:36em;margin:0 auto 30px;color:#fff3e8}
+.final-cta .btn-white{background:#fff;color:var(--orange-600)}
+.final-cta .btn-white:hover{background:#fff6ec;transform:translateY(-2px)}
+
+/* ---------- Footer ---------- */
+.site-footer{background:var(--leaf-900);color:#d6e0d2;padding-block:clamp(44px,7vw,68px)}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:34px}
+.footer-brand .brand-name{color:#fff;font-size:1.3rem}
+.footer-brand p{margin:14px 0 0;font-size:.95rem;color:#b7c6b2;max-width:34ch}
+.footer-col h4{font-family:"Figtree",sans-serif;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;
+  color:#8fa88a;margin:0 0 14px}
+.footer-col ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.footer-col a,.footer-col span{color:#d6e0d2;text-decoration:none;font-size:.96rem}
+.footer-col a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:36px;padding-top:22px;
+  display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:space-between;align-items:center;font-size:.86rem;color:#98ab93}
+.footer-bottom a{color:#fff;text-decoration:none;font-weight:600}
+.footer-bottom a:hover{color:var(--orange-200)}
+@media (max-width:720px){ .footer-grid{grid-template-columns:1fr 1fr} .footer-brand{grid-column:1/-1} }
+@media (max-width:440px){ .footer-grid{grid-template-columns:1fr} }
+
+/* ---------- Reveal ---------- */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease, transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none;transition:none}
+  .btn,.svc,.dual .card,.btn-primary:hover,.btn-leaf:hover{transition:none}
+}
+</style>
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="Tree-Mendous Tree Service home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22v-6"/><path d="M12 16c-3.5 0-6-2.4-6-5.4C6 8 7.4 6.6 8 6c-.3-2 1.4-4 4-4s4.3 2 4 4c.6.6 2 2 2 4.6 0 3-2.5 5.4-6 5.4Z"/></svg>
+      </span>
+      <span class="brand-text">
+        <span class="brand-name">Tree-<span class="orange">Mendous</span> Tree Service</span>
+        <span class="brand-sub">Spring Hill, FL &middot; Removal &amp; Nursery</span>
+      </span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="#services">Tree Services</a>
+      <a href="#nursery">Nursery</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#visit">Visit</a>
+    </nav>
+    <div class="header-cta">
+      <a class="btn btn-primary header-call" href="tel:+18139560013">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2 4.2 2 2 0 0 1 4 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8.1 9.8a16 16 0 0 0 6 6l1.3-1.1a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.8 2Z"/></svg>
+        <span>Call</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="hero-bg">
+    <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=1900&q=80" alt="A large, healthy oak tree with a full green canopy against a blue sky" fetchpriority="high">
+  </div>
+  <div class="wrap hero-inner">
+    <span class="eyebrow"><span class="dot"></span> Tree service &amp; plant nursery, together</span>
+    <h1>We clear the old, then help you <span class="leaf">grow the new</span>.</h1>
+    <p class="lede">Tree-Mendous is Spring Hill's tree crew and plant nursery in one. We trim, remove and clear the trees you need gone &mdash; and we grow the trees and plants to replant in their place.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="tel:+18139560013">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2 4.2 2 2 0 0 1 4 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8.1 9.8a16 16 0 0 0 6 6l1.3-1.1a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.8 2Z"/></svg>
+        (813) 956-0013
+      </a>
+      <a class="btn btn-ghost" href="#services">See what we do</a>
+    </div>
+    <div class="hero-stats">
+      <div class="hstat">
+        <b>5.0<span class="stars" style="font-size:1rem">&#9733;</span></b>
+        <span>Perfect Google rating</span>
+      </div>
+      <div class="hstat">
+        <b>85</b>
+        <span>Verified reviews</span>
+      </div>
+      <div class="hstat">
+        <b>2&nbsp;in&nbsp;1</b>
+        <span>Tree crew + nursery</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DUAL INTRO ============ -->
+<section class="section">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="kicker">The Tree-Mendous difference</span>
+      <h2>Most companies remove trees. We do that &mdash; and replant.</h2>
+      <p>That means one trusted local crew for the whole life of your yard: from the tree that has to come down to the ones you'll watch grow for decades.</p>
+    </div>
+    <div class="dual">
+      <article class="card reveal">
+        <img src="https://images.unsplash.com/photo-1765064520245-2baac5e82689?auto=format&fit=crop&w=900&q=80" alt="An arborist up in a tree carefully working through the branches" loading="lazy">
+        <div class="card-body">
+          <span class="tag">Tree Service</span>
+          <h3>Trees down, done right</h3>
+          <p>Trimming, removals, oak takedowns and full lot clearing &mdash; handled safely and cleaned up like we were never there.</p>
+        </div>
+      </article>
+      <article class="card reveal">
+        <img src="https://images.unsplash.com/photo-1523348837708-15d4a09cfac2?auto=format&fit=crop&w=900&q=80" alt="Rows of young potted seedlings ready to be planted" loading="lazy">
+        <div class="card-body">
+          <span class="tag green">Plant Nursery</span>
+          <h3>Trees &amp; plants to regrow</h3>
+          <p>Pick from healthy trees and plants at our Spring Hill nursery and let us put the green back into your cleared space.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section class="section services-band" id="services">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">Tree Services</span>
+      <h2>Everything that needs a saw, a rope, or a crew</h2>
+      <p>Whether it's one overgrown limb or a whole lot to clear, our team shows up on time and treats your property with care.</p>
+    </div>
+    <div class="svc-grid">
+      <article class="svc reveal">
+        <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 4.5 20 10"/><path d="m3 21 8.5-8.5"/><path d="M11.5 12.5 15 9l-2-2 3.5-3.5a2.1 2.1 0 0 1 3 3L16 10l-2-2-3.5 3.5"/></svg></span>
+        <h3>Tree Trimming</h3>
+        <p>Shaping, thinning and clearance pruning that keeps your trees healthy, safe and looking their best year-round.</p>
+      </article>
+      <article class="svc reveal">
+        <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22v-7"/><path d="M9 15h6"/><path d="M12 15c-3.9 0-7-2.8-7-6.3 0-2.9 1.9-4.4 2.6-5-.4-2.4 1.6-4.7 4.4-4.7s4.8 2.3 4.4 4.7c.7.6 2.6 2.1 2.6 5C19 12.2 15.9 15 12 15Z"/></svg></span>
+        <h3>Tree Removal</h3>
+        <p>Safe, efficient removal of dead, damaged or unwanted trees &mdash; including big oaks &mdash; right down to the ground.</p>
+      </article>
+      <article class="svc reveal">
+        <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18"/><path d="M5 20V9l4-3 4 3v11"/><path d="M13 20v-7l4-3 4 3v7"/></svg></span>
+        <h3>Lot Clearing</h3>
+        <p>From a single overgrown corner to an entire building lot, we clear brush and trees so you can start fresh.</p>
+      </article>
+      <article class="svc reveal">
+        <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3.5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M19.1 4.9 17 7M7 17l-2.1 2.1"/></svg></span>
+        <h3>Storm &amp; Cleanup</h3>
+        <p>Downed limbs, debris and yard cleanup hauled away so your property looks like the work never happened.</p>
+      </article>
+      <article class="svc reveal">
+        <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c5-2 8-6 8-11V5l-8-3-8 3v6c0 5 3 9 8 11Z"/><path d="M9 11.5 11 14l4-4.5"/></svg></span>
+        <h3>Oak Removal</h3>
+        <p>Large hardwood and oak removals are our specialty &mdash; the heavy, tricky jobs handled the right way.</p>
+      </article>
+      <article class="svc reveal">
+        <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20c-.5-4 1-8 5-11"/><path d="M4 13c0-3.3 2.7-6 6-6 .7 0 1.4.1 2 .3"/><path d="M20 8c0 4.4-3.6 8-8 8"/><path d="M20 8c-4.4 0-8 3.6-8 8"/></svg></span>
+        <h3>Replant &amp; Restore</h3>
+        <p>The part only we can offer: put fresh trees and plants from our nursery right back where the old ones stood.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ NURSERY SPLIT ============ -->
+<section class="section" id="nursery">
+  <div class="wrap">
+    <div class="split">
+      <div class="split-media reveal">
+        <img src="https://images.unsplash.com/photo-1598902108854-10e335adac99?auto=format&fit=crop&w=900&q=80" alt="A lush, green nursery garden full of established plants and trees" loading="lazy">
+      </div>
+      <div class="split-body reveal">
+        <span class="kicker">The Nursery</span>
+        <h2>A whole nursery of trees &amp; plants, grown for Florida yards</h2>
+        <p>What makes Tree-Mendous different is simple: we don't just take trees away. Come by our Spring Hill nursery and choose from healthy trees and plants ready to thrive in our climate.</p>
+        <ul class="check-list">
+          <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4 4L19 7"/></svg></span> Shade trees, palms and ornamentals</li>
+          <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4 4L19 7"/></svg></span> Plants sized for replanting a cleared yard</li>
+          <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4 4L19 7"/></svg></span> Advice from a crew that plants for a living</li>
+        </ul>
+        <div class="nursery-strip">
+          <img src="https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=500&q=80" alt="Young seedlings sprouting in a nursery tray" loading="lazy">
+          <img src="https://images.unsplash.com/photo-1595351298020-038700609878?auto=format&fit=crop&w=500&q=80" alt="Gloved hands gently planting a young seedling into rich soil" loading="lazy">
+          <img src="https://images.unsplash.com/photo-1611843467160-25afb8df1074?auto=format&fit=crop&w=500&q=80" alt="Hands settling a small plant into freshly turned earth" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PALM CALLOUT ============ -->
+<section class="section" style="padding-top:0">
+  <div class="wrap">
+    <div class="palm-callout reveal">
+      <img src="https://images.unsplash.com/photo-1647871776266-321192d0c961?auto=format&fit=crop&w=1400&q=80" alt="Tall Florida palm trees swaying against a bright, cloudy sky" loading="lazy">
+      <div class="inner">
+        <span class="kicker" style="color:var(--orange-200)">Palms &amp; problem trees</span>
+        <h2>We spot the trouble you can't see from the ground</h2>
+        <p>Rot, weak roots and storm-risk limbs often hide out of sight until they fail. Our crew climbs up, takes a real look, and tells you straight what's healthy and what's a hazard &mdash; before the next big wind does.</p>
+        <a class="btn btn-primary" href="tel:+18139560013">Talk to the crew &middot; (813) 956-0013</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ REVIEWS ============ -->
+<section class="section reviews-band" id="reviews">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="kicker">Reviews</span>
+      <h2>85 reviews, a perfect 5.0</h2>
+      <p style="color:#cfe0cb">Here's what Spring Hill neighbors say after the trucks pull away.</p>
+    </div>
+    <div class="review-grid">
+      <article class="review reveal">
+        <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <blockquote>&ldquo;My wife and I used them to clear our lot. They showed up on time and went above and beyond our expectations. We look forward to working with them again with ordering trees and plants.&rdquo;</blockquote>
+        <div class="who">
+          <span class="avatar" aria-hidden="true">K</span>
+          <div><b>Ken Mcneilly</b><span>Lot clearing</span></div>
+        </div>
+      </article>
+      <article class="review reveal">
+        <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <blockquote>&ldquo;After getting several quotes, Tree-Mendous was not only the least expensive, but they were professional, on time and did an awesome job. They cut down the oak tree, cleaned up the yard like they were never there.&rdquo;</blockquote>
+        <div class="who">
+          <span class="avatar" aria-hidden="true">E</span>
+          <div><b>E.R.</b><span>Oak removal</span></div>
+        </div>
+      </article>
+      <article class="review reveal">
+        <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <blockquote>&ldquo;Halfway through trimming they discovered the palms were rotten halfway up and at risk of falling in the wind&hellip; I highly recommend if you are needing any tree work done.&rdquo;</blockquote>
+        <div class="who">
+          <span class="avatar" aria-hidden="true">A</span>
+          <div><b>Ashley George</b><span>Palm trimming</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VISIT / INFO ============ -->
+<section class="section" id="visit">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">Visit &amp; Hours</span>
+      <h2>Find us in Spring Hill</h2>
+    </div>
+    <div class="info-grid">
+      <div class="info-card reveal">
+        <h3>Get in touch</h3>
+        <ul class="contact-lines">
+          <li>
+            <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2 4.2 2 2 0 0 1 4 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8.1 9.8a16 16 0 0 0 6 6l1.3-1.1a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.8 2Z"/></svg></span>
+            <div><b>Call or text</b><a href="tel:+18139560013">(813) 956-0013</a></div>
+          </li>
+          <li>
+            <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span>
+            <div><b>Nursery &amp; yard</b><span>15952 Little Ranch Rd, Spring Hill, FL 34610</span></div>
+          </li>
+          <li>
+            <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c5-2 8-6 8-11V5l-8-3-8 3v6c0 5 3 9 8 11Z"/></svg></span>
+            <div><b>Service area</b><span>Spring Hill &amp; surrounding Hernando County</span></div>
+          </li>
+        </ul>
+        <a class="btn btn-leaf" href="https://www.google.com/maps/dir/?api=1&destination=15952+Little+Ranch+Rd+Spring+Hill+FL+34610" target="_blank" rel="noopener">Get directions</a>
+      </div>
+      <div class="info-card reveal">
+        <span class="today-pill" id="todayPill"><span class="dot"></span> <span id="todayText">Open by appointment</span></span>
+        <h3>Hours</h3>
+        <table class="hours">
+          <tbody>
+            <tr><th>Monday</th><td>8AM &ndash; 4PM</td></tr>
+            <tr><th>Tuesday</th><td>8AM &ndash; 4PM</td></tr>
+            <tr><th>Wednesday</th><td>8AM &ndash; 4PM</td></tr>
+            <tr><th>Thursday</th><td>8AM &ndash; 4PM</td></tr>
+            <tr><th>Friday</th><td>8AM &ndash; 4PM</td></tr>
+            <tr><th>Saturday</th><td>9AM &ndash; 4PM</td></tr>
+            <tr><th>Sunday</th><td class="closed">Closed</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FINAL CTA ============ -->
+<section class="section final-cta">
+  <div class="wrap">
+    <h2 class="reveal">Got a tree to lose &mdash; or one to plant?</h2>
+    <p class="reveal">Call the crew that handles both. We'll take a look, clear what needs to go, and help you grow something better in its place.</p>
+    <a class="btn btn-white reveal" href="tel:+18139560013">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2 4.2 2 2 0 0 1 4 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8.1 9.8a16 16 0 0 0 6 6l1.3-1.1a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.8 2Z"/></svg>
+      Call (813) 956-0013
+    </a>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <span class="brand-name" style="font-family:'Calistoga',serif">Tree-Mendous Tree Service, Inc</span>
+        <p>Spring Hill's tree removal crew and plant nursery in one &mdash; clearing trees and growing new ones across Hernando County.</p>
+      </div>
+      <div class="footer-col">
+        <h4>What we do</h4>
+        <ul>
+          <li><a href="#services">Tree trimming</a></li>
+          <li><a href="#services">Tree &amp; oak removal</a></li>
+          <li><a href="#services">Lot clearing</a></li>
+          <li><a href="#nursery">Plant nursery</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Visit</h4>
+        <ul>
+          <li><a href="tel:+18139560013">(813) 956-0013</a></li>
+          <li><span>15952 Little Ranch Rd</span></li>
+          <li><span>Spring Hill, FL 34610</span></li>
+          <li><span>Mon&ndash;Fri 8&ndash;4 &middot; Sat 9&ndash;4</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span id="yr">2026</span> Tree-Mendous Tree Service, Inc. All rights reserved.</span>
+      <span>Website by <a href="https://wilsoninnovations.net" target="_blank" rel="noopener">Wilson Innovations</a></span>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ JSON-LD ============ -->
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"LocalBusiness",
+  "name":"Tree-Mendous Tree Service, Inc",
+  "description":"Tree service and plant nursery in Spring Hill, FL. Tree trimming, removal, oak removal and lot clearing, plus a nursery of trees and plants for replanting.",
+  "image":"https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=1200&q=80",
+  "url":"https://wilsonramstead.github.io/tree-mendous/",
+  "telephone":"+18139560013",
+  "address":{
+    "@type":"PostalAddress",
+    "streetAddress":"15952 Little Ranch Rd",
+    "addressLocality":"Spring Hill",
+    "addressRegion":"FL",
+    "postalCode":"34610",
+    "addressCountry":"US"
+  },
+  "aggregateRating":{
+    "@type":"AggregateRating",
+    "ratingValue":"5.0",
+    "reviewCount":"85"
+  },
+  "openingHoursSpecification":[
+    {"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"08:00","closes":"16:00"},
+    {"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"09:00","closes":"16:00"}
+  ],
+  "areaServed":"Spring Hill, FL"
+}
+</script>
+
+<script>
+(function(){
+  // Year
+  var y=document.getElementById('yr'); if(y){y.textContent=new Date().getFullYear();}
+
+  // Today's hours pill
+  try{
+    var days=[["Closed today",false],["Open Mon 8AM–4PM",true],["Open Tue 8AM–4PM",true],["Open Wed 8AM–4PM",true],["Open Thu 8AM–4PM",true],["Open Fri 8AM–4PM",true],["Open Sat 9AM–4PM",true]];
+    var d=new Date().getDay();
+    var info=days[d];
+    var t=document.getElementById('todayText');
+    var pill=document.getElementById('todayPill');
+    if(t){t.textContent=info[0];}
+    if(pill && !info[1]){
+      pill.style.background="#f6dcc4"; pill.style.color="#c95f12";
+      var dot=pill.querySelector('.dot'); if(dot){dot.style.background="#e0721e";}
+    }
+  }catch(e){}
+
+  // Reveal on scroll
+  var els=document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target);} });
+    },{threshold:.12, rootMargin:"0px 0px -40px 0px"});
+    els.forEach(function(el){io.observe(el);});
+  } else {
+    els.forEach(function(el){el.classList.add('in');});
+  }
+})();
+</script>
+
+</body>
+</html>
